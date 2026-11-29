@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: vipper-md
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node index.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PAIR_KEY
+        value: "123"
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: TIMEZONE
+        value: "UTC"
+      - key: MAX_SESSIONS
+        value: "20"
