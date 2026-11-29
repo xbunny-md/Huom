@@ -1,0 +1,6 @@
+{
+  "name": "Vipper MD - WhatsApp Multi-Device Bot Management Portal",
+  "description": "Enterprise WhatsApp multi-device bot portal with instant pairing codes, real-time fleet telemetry, Baileys socket controls, command management, and administration dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
